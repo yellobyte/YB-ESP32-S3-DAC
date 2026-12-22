@@ -73,7 +73,7 @@ Each speaker channel produces max. 1.3W output power at 8Ω. If your project re
 The board uses a WCH chip CH343P (USB-UART bridge). If you haven't done yet then you need to install the CH343 Driver on your Laptop/PC. For Windows go [here](https://www.wch-ic.com/search?t=all&q=ch343) and download and install the newest version of the driver. Linux provides CH34x drivers by default.
 
 ### Arduino IDE:
-The provided examples will tell you, what additional libraries are needed for a successful build, e.g. TLV320DAC3101, Adafruit TLV320 I2S, Adafruit BusIO, etc. If you haven't done so, open the Library Manager and add them to your environment.
+The provided examples will tell you, what additional libraries are needed for a successful build, e.g. TLV320DAC3101, Adafruit TLV320 I2S, Adafruit BusIO, etc. If you haven't done so, open the Library Manager and add them to your Arduino development environment.
 
  ![](https://github.com/yellobyte/YB-ESP32-S3-DAC/raw/main/doc/Adding_needed_libraries_with_library_manager.jpg)
 

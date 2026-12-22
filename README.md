@@ -73,6 +73,10 @@ Each speaker channel produces max. 1.3W output power at 8Ω. If your project re
 The board uses a WCH chip CH343P (USB-UART bridge). If you haven't done yet then you need to install the CH343 Driver on your Laptop/PC. For Windows go [here](https://www.wch-ic.com/search?t=all&q=ch343) and download and install the newest version of the driver. Linux provides CH34x drivers by default.
 
 ### Arduino IDE:
+If your Board Selection Menu doesn't show any ESP32 Boards then you need to add the following line under **File->Preferences->Settings->Additional Boards Manager URLs**: *https://<i></i>espressif.github.io/arduino-esp32/package_esp32_index.json*  
+
+ ![](https://github.com/yellobyte/YB-ESP32-S3-DAC/raw/main/doc/Additional_Board_Manager_URLs.jpg)
+
 As of Arduino ESP32 Core V3.3.6 you open the board list, enter "yb" and select "**Yellobyte YB-ESP32-S3-DAC**". Then choose the proper settings for COM port, debug level, etc. as shown below. Be aware, since the ESP32-S3 MCU is very versatile there are a lot of build options to play with. Espressif's homepage offers some help.
 
 Correct **settings** for boards with 16MB Flash & 8MB PSRAM (**-N16R8**):
